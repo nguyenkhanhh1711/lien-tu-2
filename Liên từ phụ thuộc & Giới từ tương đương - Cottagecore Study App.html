@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>liên từ phụ thuộc & giới từ! 🍀</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts hỗ trợ tiếng Việt đẹp, bo tròn -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Typography */
+    .font-cute {
+      font-family: 'Mali', cursive, sans-serif;
+    }
+    .font-body {
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Nền họa tiết caro xanh bơ / matcha pastel (Gingham Plaid) */
+    .bg-gingham {
+      background-color: #dcebc7;
+      background-image:
+        linear-gradient(90deg, rgba(169, 206, 134, 0.38) 50%, transparent 50%),
+        linear-gradient(rgba(169, 206, 134, 0.38) 50%, transparent 50%);
+      background-size: 56px 56px;
+    }
+
+    /* Header & Footer xanh lá chấm bi trắng mờ (Polka Dots) */
+    .bg-polka {
+      background-color: #78a958;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.28) 2.5px, transparent 2.5px);
+      background-size: 18px 18px;
+    }
+
+    /* Hiệu ứng đốm sáng vàng pastel mờ (Bokeh Sparkles) */
+    .bokeh-dot {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(255, 244, 158, 0.9) 0%, rgba(255, 244, 158, 0) 70%);
+      pointer-events: none;
+    }
+
+    /* Nút viên thuốc (Pill button) kiểu Carrd */
+    .pill-btn {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      box-shadow: 0 3px 0 rgba(120, 169, 88, 0.22), 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+    .pill-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 0 rgba(120, 169, 88, 0.28), 0 6px 14px rgba(0, 0, 0, 0.08);
+    }
+    .pill-btn:active {
+      transform: translateY(1px);
+      box-shadow: 0 1px 0 rgba(120, 169, 88, 0.22);
+    }
+    .pill-active {
+      outline: 2.5px solid #5f8c43;
+      transform: translateX(4px);
+    }
+
+    /* Hiệu ứng rung nhẹ khi chọn sai */
+    @keyframes shakeWrong {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .animate-shake {
+      animation: shakeWrong 0.4s ease-in-out;
+    }
+
+    /* Hiệu ứng hiện nhẹ nội dung */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.28s ease-out;
+    }
+
+    /* Custom scrollbar xinh xắn */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #eef6e4;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #a3c987;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #78a958;
+    }
+  </style>
+</head>
+<body class="bg-gingham font-body min-h-screen flex items-center justify-center p-2 sm:p-5 text-[#496335]">
+
+  <!-- Khung giao diện chính kiểu Carrd -->
+  <div class="w-full max-w-5xl bg-gingham rounded-[28px] overflow-hidden shadow-[0_14px_40px_rgba(73,99,53,0.28)] border-[3px] border-[#8dbd6b]">
+
+    <!-- HEADER: Xanh lá chấm bi -->
+    <header class="bg-polka px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3 border-b-2 border-[#679549]">
+      <div class="w-10 hidden sm:block"></div>
+      <h1 class="font-cute text-white text-lg sm:text-2xl font-bold tracking-wide text-center drop-shadow-[0_2px_2px_rgba(61,91,42,0.45)] flex items-center gap-2">
+        <span>liên từ phụ thuộc &amp; giới từ!</span>
+        <!-- Inline SVG cỏ 4 lá nhỏ -->
+        <svg class="w-6 h-6 shrink-0" viewBox="0 0 64 64" fill="none">
+          <g transform="translate(32,32)">
+            <path d="M0 -4 C-8 -22, -24 -22, -22 -4 C-20 4, -8 4, 0 -4 Z" fill="#dcfce7" transform="rotate(-10)"/>
+            <path d="M0 -4 C8 -22, 24 -22, 22 -4 C20 4, 8 4, 0 -4 Z" fill="#bbf7d0" transform="rotate(10)"/>
+            <path d="M0 4 C-8 22, -24 22, -22 4 C-20 -4, -8 -4, 0 4 Z" fill="#bbf7d0" transform="rotate(10)"/>
+            <path d="M0 4 C8 22, 24 22, 22 4 C20 -4, 8 -4, 0 4 Z" fill="#dcfce7" transform="rotate(-10)"/>
+            <circle cx="0" cy="0" r="3" fill="#fef08a"/>
+          </g>
+        </svg>
+      </h1>
+      <!-- Nút bật/tắt âm thanh (SFX) -->
+      <button id="sfxToggleBtn" onclick="toggleSfx()" title="Bật/tắt âm thanh"
+        class="bg-[#f4fae8] hover:bg-white text-[#4f7336] font-cute font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full border-2 border-[#a8cf8c] shadow-sm flex items-center gap-1.5 transition shrink-0">
+        <span id="sfxIcon">🔊</span>
+        <span id="sfxText" class="hidden sm:inline">SFX</span>
+      </button>
+    </header>
+
+    <!-- MAIN: Bố cục 2 cột -->
+    <main class="p-3 sm:p-6 flex flex-col md:flex-row gap-5 items-stretch">
+
+      <!-- CỘT TRÁI: Sidebar điều hướng (giống cột socials) -->
+      <aside class="w-full md:w-[220px] shrink-0 flex flex-col items-center">
+        <h2 class="font-cute text-[#3c5929] text-3xl sm:text-[34px] font-bold mb-3 drop-shadow-[0_1px_0_rgba(255,255,255,0.8)]">
+          danh mục
+        </h2>
+        <nav class="w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-1 gap-2.5">
+          <button onclick="switchTab('home')" id="nav-home"
+            class="pill-btn font-cute font-bold text-[15px] text-[#7c5a18] bg-[#fff8c4] border-2 border-[#efe292] rounded-full py-2.5 px-4 text-center">
+            Trang chủ
+          </button>
+          <button onclick="switchTab('theory')" id="nav-theory"
+            class="pill-btn font-cute font-bold text-[15px] text-[#2d627d] bg-[#d9f0fb] border-2 border-[#b2ddf2] rounded-full py-2.5 px-4 text-center">
+            Bản chất &amp; Dấu hiệu
+          </button>
+          <button onclick="switchTab('compare')" id="nav-compare"
+            class="pill-btn font-cute font-bold text-[15px] text-[#7c5a18] bg-[#fff8c4] border-2 border-[#efe292] rounded-full py-2.5 px-4 text-center">
+            Bảng so sánh
+          </button>
+          <button onclick="switchTab('tips')" id="nav-tips"
+            class="pill-btn font-cute font-bold text-[15px] text-[#2d627d] bg-[#d9f0fb] border-2 border-[#b2ddf2] rounded-full py-2.5 px-4 text-center">
+            Mẹo tránh bẫy
+          </button>
+          <button onclick="switchTab('quiz')" id="nav-quiz"
+            class="pill-btn font-cute font-bold text-[15px] text-[#7c5a18] bg-[#fff8c4] border-2 border-[#efe292] rounded-full py-2.5 px-4 text-center col-span-2 sm:col-span-1">
+            Luyện tập (30 câu)
+          </button>
+        </nav>
+
+        <!-- Widget điểm nhỏ xinh trên desktop -->
+        <div class="hidden md:flex mt-5 w-full bg-white/80 rounded-2xl p-3 border-2 border-[#c2ddab] flex-col items-center gap-1.5 text-center shadow-sm">
+          <span class="font-cute text-xs font-bold text-[#5a803e] uppercase tracking-wider">Tiến độ của bạn</span>
+          <div class="w-full bg-[#e4f0d6] h-2.5 rounded-full overflow-hidden">
+            <div id="sideProgressBar" class="bg-[#78a958] h-full rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <p class="text-xs font-bold text-[#496335]">
+            <span id="sideAnswered">0</span>/30 câu &bull;
+            <span class="text-[#3f8f3f]">✓ <span id="sideCorrect">0</span></span> &bull;
+            <span class="text-[#c95353]">✗ <span id="sideWrong">0</span></span>
+          </p>
+        </div>
+      </aside>
+
+      <!-- CỘT PHẢI: Khung nội dung chính (thẻ trắng bo góc + cỏ 4 lá SVG + bokeh) -->
+      <section class="relative flex-1 bg-white rounded-[24px] p-5 sm:p-7 border-2 border-[#e3eed6] shadow-[0_8px_24px_rgba(92,130,65,0.12)] overflow-hidden min-h-[460px]">
+
+        <!-- Trang trí đốm sáng vàng pastel mờ (bokeh sparkles) -->
+        <div class="bokeh-dot w-24 h-24 -top-6 -left-6"></div>
+        <div class="bokeh-dot w-16 h-16 top-16 left-10"></div>
+        <div class="bokeh-dot w-20 h-20 -bottom-4 right-16"></div>
+        <div class="bokeh-dot w-14 h-14 bottom-16 right-6"></div>
+
+        <!-- Trang trí cỏ 4 lá góc trên trái -->
+        <svg class="absolute top-3 left-3 w-11 h-11 opacity-90 pointer-events-none" viewBox="0 0 80 80">
+          <g transform="translate(40,40) rotate(-18)">
+            <ellipse cx="0" cy="-16" rx="11" ry="15" fill="#9bc767" transform="rotate(-12)"/>
+            <ellipse cx="0" cy="-16" rx="11" ry="15" fill="#82b44b" transform="rotate(12)"/>
+            <ellipse cx="16" cy="0" rx="15" ry="11" fill="#a8d178" transform="rotate(-12)"/>
+            <ellipse cx="16" cy="0" rx="15" ry="11" fill="#8dbd58" transform="rotate(12)"/>
+            <ellipse cx="0" cy="16" rx="11" ry="15" fill="#8dbd58" transform="rotate(-12)"/>
+            <ellipse cx="0" cy="16" rx="11" ry="15" fill="#a8d178" transform="rotate(12)"/>
+            <ellipse cx="-16" cy="0" rx="15" ry="11" fill="#82b44b" transform="rotate(-12)"/>
+            <ellipse cx="-16" cy="0" rx="15" ry="11" fill="#9bc767" transform="rotate(12)"/>
+            <circle cx="0" cy="0" r="4" fill="#fff7b2"/>
+          </g>
+        </svg>
+
+        <!-- Trang trí cỏ 4 lá nhỏ góc dưới phải -->
+        <svg class="absolute bottom-3 right-3 w-12 h-12 opacity-85 pointer-events-none" viewBox="0 0 80 80">
+          <g transform="translate(40,40) rotate(22)">
+            <path d="M0 0 C-10 -22, -26 -10, -8 0 Z" fill="#8dbd58"/>
+            <path d="M0 0 C10 -22, 26 -10, 8 0 Z" fill="#a8d178"/>
+            <path d="M0 0 C22 -10, 22 10, 0 8 Z" fill="#82b44b"/>
+            <path d="M0 0 C10 22, -10 22, 0 8 Z" fill="#9bc767"/>
+            <path d="M0 0 C-22 10, -22 -10, -8 0 Z" fill="#a8d178"/>
+            <circle cx="0" cy="0" r="4" fill="#fef08a"/>
+          </g>
+        </svg>
+
+        <!-- Vùng nội dung động các Tab -->
+        <div id="contentArea" class="relative z-10">
+          <!-- Render bằng JavaScript -->
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: Xanh lá chấm bi + 3 nút viên thuốc -->
+    <footer class="bg-polka px-4 sm:px-6 py-3.5 border-t-2 border-[#679549] flex flex-wrap items-center justify-center gap-3 sm:gap-6">
+      <button onclick="openSummaryModal()"
+        class="pill-btn bg-[#f4fae8] hover:bg-white text-[#527536] font-cute font-bold text-sm sm:text-base px-6 py-2 rounded-full border-2 border-[#b5d69b]">
+        Tóm tắt nhanh
+      </button>
+      <button onclick="openResetModal()"
+        class="pill-btn bg-[#f4fae8] hover:bg-white text-[#527536] font-cute font-bold text-sm sm:text-base px-6 py-2 rounded-full border-2 border-[#b5d69b]">
+        Làm lại bài
+      </button>
+      <button onclick="openScoreModal()"
+        class="pill-btn bg-[#f4fae8] hover:bg-white text-[#527536] font-cute font-bold text-sm sm:text-base px-6 py-2 rounded-full border-2 border-[#b5d69b]">
+        Điểm của bạn
+      </button>
+    </footer>
+  </div>
+
+  <!-- MODAL: Tóm tắt nhanh -->
+  <div id="summaryModal" class="fixed inset-0 bg-black/35 backdrop-blur-[2px] hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-[24px] max-w-md w-full p-6 border-[3px] border-[#8dbd6b] shadow-2xl animate-fade-up relative">
+      <button onclick="closeModal('summaryModal')" class="absolute top-3.5 right-4 text-[#78a958] hover:text-[#496335] font-cute font-bold text-xl">✕</button>
+      <h3 class="font-cute text-2xl font-bold text-[#4b7530] mb-3 flex items-center gap-2">🍀 Tóm tắt nhanh</h3>
+      <div class="space-y-2.5 text-sm leading-relaxed">
+        <div class="bg-[#fff8c4]/70 rounded-xl p-3 border border-[#efe292]">
+          <strong class="text-[#7c5a18]">1. Liên từ phụ thuộc + S + V (Mệnh đề)</strong><br />
+          <em>although, though, even though, because, since, as, while, unless, so that, except that…</em>
+        </div>
+        <div class="bg-[#d9f0fb]/70 rounded-xl p-3 border border-[#b2ddf2]">
+          <strong class="text-[#2d627d]">2. Giới từ + N / V-ing (Cụm danh từ)</strong><br />
+          <em>despite, in spite of, because of, due to, owing to, during, without, in case of, instead of, besides…</em>
+        </div>
+        <div class="bg-[#f0f7e6] rounded-xl p-3 border border-[#c2ddab]">
+          <strong class="text-[#496335]">3. Mẹo nhớ 3 giây:</strong> Thấy <code class="bg-white px-1 rounded font-bold">the fact that</code> → chọn Giới từ! Không bao giờ có <code class="bg-white px-1 rounded font-bold">despite of</code>!
+        </div>
+      </div>
+      <button onclick="closeModal('summaryModal')" class="mt-4 w-full pill-btn bg-[#78a958] text-white font-cute font-bold py-2 rounded-full">
+        Đã hiểu rồi!
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL: Điểm của bạn / Tổng kết -->
+  <div id="scoreModal" class="fixed inset-0 bg-black/35 backdrop-blur-[2px] hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-[24px] max-w-md w-full p-6 border-[3px] border-[#8dbd6b] shadow-2xl animate-fade-up relative text-center">
+      <button onclick="closeModal('scoreModal')" class="absolute top-3.5 right-4 text-[#78a958] hover:text-[#496335] font-cute font-bold text-xl">✕</button>
+      <div class="text-4xl mb-1" id="scoreEmoji">🍀</div>
+      <h3 class="font-cute text-2xl font-bold text-[#4b7530] mb-1">Kết quả của bạn</h3>
+      <p id="scorePraise" class="text-sm text-[#6b8653] font-semibold mb-4">Cố gắng hoàn thành đủ 30 câu nhé!</p>
+      <div class="grid grid-cols-3 gap-2.5 mb-4">
+        <div class="bg-[#fff8c4] rounded-2xl p-3 border border-[#efe292]">
+          <div class="text-2xl font-cute font-bold text-[#7c5a18]" id="modalAnswered">0/30</div>
+          <div class="text-xs font-bold text-[#947228]">Đã làm</div>
+        </div>
+        <div class="bg-[#e3f6df] rounded-2xl p-3 border border-[#b4dfb0]">
+          <div class="text-2xl font-cute font-bold text-[#2f7a38]" id="modalCorrect">0</div>
+          <div class="text-xs font-bold text-[#3f8f47]">Đúng</div>
+        </div>
+        <div class="bg-[#fde8e8] rounded-2xl p-3 border border-[#f5bcbc]">
+          <div class="text-2xl font-cute font-bold text-[#b84444]" id="modalWrong">0</div>
+          <div class="text-xs font-bold text-[#c75858]">Sai</div>
+        </div>
+      </div>
+      <div class="flex gap-2.5">
+        <button onclick="closeModal('scoreModal'); switchTab('quiz')" class="flex-1 pill-btn bg-[#d9f0fb] text-[#2d627d] border border-[#b2ddf2] font-cute font-bold py-2 rounded-full">
+          Luyện tiếp
+        </button>
+        <button onclick="closeModal('scoreModal')" class="flex-1 pill-btn bg-[#78a958] text-white font-cute font-bold py-2 rounded-full">
+          Đóng
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Xác nhận làm lại (không dùng confirm()) -->
+  <div id="resetModal" class="fixed inset-0 bg-black/35 backdrop-blur-[2px] hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-[24px] max-w-sm w-full p-6 border-[3px] border-[#8dbd6b] shadow-2xl animate-fade-up text-center">
+      <div class="text-3xl mb-2">🌱</div>
+      <h3 class="font-cute text-xl font-bold text-[#4b7530] mb-2">Làm lại bài từ đầu?</h3>
+      <p class="text-sm text-[#5d7747] mb-5">Toàn bộ đáp án và điểm số của 30 câu sẽ được xóa để bạn luyện lại từ đầu nhé.</p>
+      <div class="flex gap-3">
+        <button onclick="closeModal('resetModal')" class="flex-1 pill-btn bg-[#f4fae8] text-[#527536] border border-[#b5d69b] font-cute font-bold py-2 rounded-full">
+          Hủy
+        </button>
+        <button onclick="confirmReset()" class="flex-1 pill-btn bg-[#e07a7a] text-white font-cute font-bold py-2 rounded-full">
+          Làm lại ngay
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       1. DỮ LIỆU 30 CÂU TRẮC NGHIỆM (Sát đề Liên từ phụ thuộc & Giới từ)
+       ===================================================================== */
+    const quizData = [
+      {
+        q: "______ the fact that the exam was extremely difficult, she still passed with flying colors.",
+        options: ["Although", "Despite", "Because", "Even though"],
+        answer: 1,
+        structure: "Sau chỗ trống có cụm danh từ “the fact that …”",
+        meaning: "Mặc dù thực tế là bài thi cực kỳ khó, cô ấy vẫn đỗ với điểm số xuất sắc.",
+        explain: "Cứ thấy “the fact that” đứng ngay sau chỗ trống thì thành phần chính là danh từ (“the fact”) → bắt buộc dùng giới từ. Chỉ có Despite là giới từ chỉ nhượng bộ."
+      },
+      {
+        q: "The outdoor concert was canceled ______ the sudden thunderstorm.",
+        options: ["because", "since", "due to", "although"],
+        answer: 2,
+        structure: "Sau chỗ trống là cụm danh từ “the sudden thunderstorm” (không có động từ)",
+        meaning: "Buổi hòa nhạc ngoài trời đã bị hủy do cơn giông bất ngờ.",
+        explain: "Because, since, although đều là liên từ (+ S + V). Chỉ có “due to” là cụm giới từ (+ N) mang nghĩa “do / bởi vì”."
+      },
+      {
+        q: "Nobody is allowed to use mobile phones ______ the final examination.",
+        options: ["while", "during", "as", "when"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “the final examination”",
+        meaning: "Không ai được phép sử dụng điện thoại di động trong suốt kỳ thi cuối kỳ.",
+        explain: "While, as, when phải đi với mệnh đề (S + V). “During” là giới từ đi với danh từ chỉ sự kiện/khoảng thời gian."
+      },
+      {
+        q: "Please break the glass ______ fire.",
+        options: ["in case", "unless", "in case of", "because"],
+        answer: 2,
+        structure: "Sau chỗ trống là danh từ đơn “fire”",
+        meaning: "Vui lòng đập vỡ kính trong trường hợp có hỏa hoạn.",
+        explain: "“In case”, “unless”, “because” phải đi với mệnh đề (S + V). “In case of + N” nghĩa là “trong trường hợp” (rất hay gặp ở biển báo)."
+      },
+      {
+        q: "______ my brother was cooking dinner, I was cleaning the living room.",
+        options: ["During", "While", "Because of", "Despite"],
+        answer: 1,
+        structure: "Sau chỗ trống là mệnh đề S + V (“my brother was cooking”)",
+        meaning: "Trong khi anh trai tôi đang nấu bữa tối, tôi đang dọn phòng khách.",
+        explain: "Có động từ chia thì “was cooking” → chọn liên từ. “While” dùng để diễn tả hai hành động song song trong quá khứ."
+      },
+      {
+        q: "We couldn’t have completed this project on time ______ your generous support.",
+        options: ["unless", "without", "although", "instead of"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “your generous support”",
+        meaning: "Chúng tôi đã không thể hoàn thành dự án đúng hạn nếu không có sự hỗ trợ nhiệt tình của bạn.",
+        explain: "“Unless” (+ S + V) mang nghĩa phủ định nhưng cần mệnh đề. “Without + N” nghĩa là “nếu không có”."
+      },
+      {
+        q: "______ the car that he bought last week was expensive, it breaks down frequently.",
+        options: ["Despite", "In spite of", "Even though", "Because of"],
+        answer: 2,
+        structure: "Chủ ngữ “the car (that he bought last week)” có động từ chính “was”",
+        meaning: "Mặc dù chiếc xe anh ấy mua tuần trước rất đắt, nó lại thường xuyên bị hỏng.",
+        explain: "Đây là bẫy mệnh đề quan hệ: nhìn kỹ ta vẫn thấy động từ chính của cả mệnh đề là “was expensive” → đây là mệnh đề hoàn chỉnh → chọn liên từ “Even though”."
+      },
+      {
+        q: "______ the laptop which she borrowed from me, everything in her bag was new.",
+        options: ["Although", "Except that", "Except for", "Because"],
+        answer: 2,
+        structure: "Thành phần chính sau chỗ trống là danh từ “the laptop” (động từ “borrowed” chỉ nằm trong mệnh đề quan hệ)",
+        meaning: "Ngoại trừ chiếc laptop cô ấy mượn tôi, mọi thứ trong túi cô ấy đều mới.",
+        explain: "Cả cụm “the laptop which she borrowed from me” chỉ là cụm danh từ → chọn giới từ “Except for” (ngoại trừ)."
+      },
+      {
+        q: "______ his lack of formal experience, the manager decided to hire him.",
+        options: ["Although", "In spite of", "Even though", "Because"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “his lack of formal experience”",
+        meaning: "Mặc dù anh ấy thiếu kinh nghiệm chính thức, người quản lý vẫn quyết định tuyển dụng anh ấy.",
+        explain: "Không có động từ chia thì sau chỗ trống → loại các liên từ (Although, Even though, Because), chọn “In spite of”."
+      },
+      {
+        q: "The company’s profits increased sharply ______ the new marketing strategy.",
+        options: ["because", "since", "thanks to", "although"],
+        answer: 2,
+        structure: "Sau chỗ trống là cụm danh từ “the new marketing strategy”",
+        meaning: "Lợi nhuận của công ty tăng mạnh nhờ có chiến lược tiếp thị mới.",
+        explain: "“Thanks to + N” là cụm giới từ chỉ nguyên nhân mang sắc thái tích cực (nhờ có)."
+      },
+      {
+        q: "______ you follow the instructions carefully, you won’t make any mistakes.",
+        options: ["Unless", "As long as", "Despite", "In case of"],
+        answer: 1,
+        structure: "Sau chỗ trống là mệnh đề S + V (“you follow the instructions carefully”)",
+        meaning: "Miễn là bạn làm theo hướng dẫn cẩn thận, bạn sẽ không mắc lỗi nào đâu.",
+        explain: "Loại Despite và In case of vì không đi với mệnh đề. Xét nghĩa: “As long as” (miễn là) phù hợp hơn “Unless” (trừ khi)."
+      },
+      {
+        q: "She took a taxi ______ waiting for the late bus in the rain.",
+        options: ["instead", "instead of", "because", "although"],
+        answer: 1,
+        structure: "Sau chỗ trống là V-ing (“waiting”)",
+        meaning: "Cô ấy đi taxi thay vì đứng đợi chuyến xe buýt muộn dưới mưa.",
+        explain: "“Instead of + V-ing / N” nghĩa là “thay vì”. “Instead” đứng một mình không có danh từ/V-ing theo sau."
+      },
+      {
+        q: "______ teaching English at school, he also writes travel articles for a magazine.",
+        options: ["In addition", "In addition to", "Because", "Although"],
+        answer: 1,
+        structure: "Sau chỗ trống là V-ing (“teaching English at school”)",
+        meaning: "Ngoài việc dạy tiếng Anh ở trường, anh ấy còn viết bài du lịch cho một tạp chí.",
+        explain: "“In addition to + V-ing / N” nghĩa là “ngoài ra / bên cạnh”. “In addition” thiếu “to” thì không đi kèm cụm danh từ/V-ing."
+      },
+      {
+        q: "Bring some extra cash ______ the shop doesn’t accept credit cards.",
+        options: ["in case of", "due to", "in case", "despite"],
+        answer: 2,
+        structure: "Sau chỗ trống là mệnh đề S + V (“the shop doesn’t accept …”)",
+        meaning: "Hãy mang theo một ít tiền mặt phòng khi cửa hàng không nhận thẻ tín dụng.",
+        explain: "In case of, due to, despite đều là giới từ (+ N/V-ing). Chỉ có “in case” là liên từ (+ S + V) mang nghĩa “phòng khi”."
+      },
+      {
+        q: "He spoke very loudly ______ everyone in the back row could hear him clearly.",
+        options: ["because of", "so that", "despite", "in spite of"],
+        answer: 1,
+        structure: "Sau chỗ trống là mệnh đề S + V (“everyone … could hear”)",
+        meaning: "Anh ấy nói rất to để mọi người ở hàng ghế sau có thể nghe rõ.",
+        explain: "Chỉ có “so that” là liên từ chỉ mục đích (+ S + V có can/could/will/would). Các đáp án khác đều là giới từ."
+      },
+      {
+        q: "______ she had a terrible headache, she attended the important meeting.",
+        options: ["Despite", "In spite of", "Although", "Owing to"],
+        answer: 2,
+        structure: "Sau chỗ trống là mệnh đề S + V (“she had a terrible headache”)",
+        meaning: "Mặc dù cô ấy bị đau đầu dữ dội, cô ấy vẫn tham dự cuộc họp quan trọng.",
+        explain: "Hai vế tương phản nhau và sau chỗ trống là một mệnh đề hoàn chỉnh → chọn liên từ “Although”."
+      },
+      {
+        q: "The train was delayed for two hours ______ a technical problem on the track.",
+        options: ["because", "owing to", "as", "though"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “a technical problem on the track”",
+        meaning: "Chuyến tàu bị trễ hai tiếng do sự cố kỹ thuật trên đường ray.",
+        explain: "“Owing to + N” tương đương với “because of / due to”, nghĩa là “do / bởi vì”."
+      },
+      {
+        q: "______ everyone in the office knew the news, nobody dared to tell the boss.",
+        options: ["Even though", "Despite", "Because of", "During"],
+        answer: 0,
+        structure: "Sau chỗ trống là mệnh đề S + V (“everyone … knew the news”)",
+        meaning: "Mặc dù mọi người trong văn phòng đều biết tin đó, không ai dám nói với sếp.",
+        explain: "Có động từ “knew” → chọn liên từ nhượng bộ “Even though”. Ba đáp án còn lại là giới từ."
+      },
+      {
+        q: "The hotel is great, ______ the rooms are a bit smaller than in the photos.",
+        options: ["except for", "except that", "despite", "in spite of"],
+        answer: 1,
+        structure: "Sau chỗ trống là mệnh đề S + V (“the rooms are a bit smaller …”)",
+        meaning: "Khách sạn rất tuyệt, ngoại trừ việc phòng hơi nhỏ hơn so với trong ảnh.",
+        explain: "“Except for + N/V-ing”, còn “Except that + S + V” (ngoại trừ việc…)."
+      },
+      {
+        q: "______ the heavy traffic, we still arrived at the airport thirty minutes early.",
+        options: ["Although", "Though", "Despite of", "In spite of"],
+        answer: 3,
+        structure: "Sau chỗ trống là cụm danh từ “the heavy traffic”",
+        meaning: "Mặc dù giao thông đông đúc, chúng tôi vẫn đến sân bay sớm 30 phút.",
+        explain: "Bẫy kinh điển: KHÔNG có “despite of”! Phải chọn “In spite of” (hoặc “Despite” đứng một mình)."
+      },
+      {
+        q: "______ he apologized sincerely, she still refused to forgive him.",
+        options: ["Despite", "Because of", "Though", "During"],
+        answer: 2,
+        structure: "Sau chỗ trống là mệnh đề S + V (“he apologized sincerely”)",
+        meaning: "Mặc dù anh ấy đã xin lỗi chân thành, cô ấy vẫn từ chối tha thứ.",
+        explain: "Chỉ có “Though” là liên từ (+ S + V). Despite, Because of, During đều là giới từ."
+      },
+      {
+        q: "I met several old friends ______ my stay in Ho Chi Minh City last summer.",
+        options: ["while", "during", "because", "although"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “my stay in Ho Chi Minh City”",
+        meaning: "Tôi đã gặp vài người bạn cũ trong suốt kỳ nghỉ ở TP.HCM mùa hè năm ngoái.",
+        explain: "“My stay” là cụm danh từ (không phải động từ) → chọn giới từ “during”."
+      },
+      {
+        q: "______ you leave right now, you will definitely be late for the interview.",
+        options: ["If", "Provided that", "Unless", "As long as"],
+        answer: 2,
+        structure: "Sau chỗ trống là mệnh đề S + V (“you leave right now”)",
+        meaning: "Nếu bạn không rời đi ngay bây giờ, bạn chắc chắn sẽ trễ buổi phỏng vấn.",
+        explain: "“Unless” = “If … not” (trừ khi / nếu không). Các đáp án khác mang nghĩa khẳng định (“nếu / miễn là”) không hợp logic câu."
+      },
+      {
+        q: "All flights were suspended ______ the fact that visibility dropped to near zero.",
+        options: ["because", "since", "as", "on account of"],
+        answer: 3,
+        structure: "Sau chỗ trống có cụm “the fact that …”",
+        meaning: "Tất cả các chuyến bay đã bị tạm hoãn do thực tế là tầm nhìn giảm xuống gần bằng không.",
+        explain: "Thấy “the fact that” → chọn cụm giới từ. “On account of” = “because of / due to” (do, bởi vì)."
+      },
+      {
+        q: "______ being exhausted after the long flight, he went straight to the conference.",
+        options: ["Although", "Despite", "Because", "Even though"],
+        answer: 1,
+        structure: "Sau chỗ trống là V-ing (“being exhausted”)",
+        meaning: "Mặc dù kiệt sức sau chuyến bay dài, anh ấy vẫn đi thẳng đến hội nghị.",
+        explain: "V-ing đứng ngay sau chỗ trống → chọn giới từ “Despite” (mặc dù)."
+      },
+      {
+        q: "We prefer living in the countryside, ______ our parents love the busy city life.",
+        options: ["despite", "because of", "whereas", "during"],
+        answer: 2,
+        structure: "Sau chỗ trống là mệnh đề S + V (“our parents love …”)",
+        meaning: "Chúng tôi thích sống ở vùng quê, trong khi bố mẹ lại yêu cuộc sống thành thị nhộn nhịp.",
+        explain: "“Whereas” là liên từ dùng để so sánh tương phản trực tiếp giữa hai mệnh đề hoàn chỉnh."
+      },
+      {
+        q: "______ the heavy workload, she managed to spend quality time with her family.",
+        options: ["Despite", "Although", "Since", "Whereas"],
+        answer: 0,
+        structure: "Sau chỗ trống là cụm danh từ “the heavy workload”",
+        meaning: "Mặc dù khối lượng công việc lớn, cô ấy vẫn xoay xở dành thời gian chất lượng cho gia đình.",
+        explain: "Chỉ có “Despite” là giới từ (+ N) chỉ nhượng bộ. Các đáp án còn lại đều phải đi với mệnh đề."
+      },
+      {
+        q: "______ English, she can also speak Japanese and Korean fluently.",
+        options: ["Beside", "Besides", "Because", "Although"],
+        answer: 1,
+        structure: "Sau chỗ trống là danh từ “English”",
+        meaning: "Ngoài tiếng Anh ra, cô ấy còn có thể nói tiếng Nhật và tiếng Hàn trôi chảy.",
+        explain: "Phân biệt: “Besides” = ngoài ra / bên cạnh đó (bổ sung ý). Còn “Beside” = ở ngay bên cạnh (vị trí vật lý)."
+      },
+      {
+        q: "______ it was raining heavily, the children insisted on playing football outside.",
+        options: ["In spite of", "Despite", "Because of", "Even though"],
+        answer: 3,
+        structure: "Sau chỗ trống là mệnh đề S + V (“it was raining heavily”)",
+        meaning: "Mặc dù trời đang mưa to, lũ trẻ vẫn nằng nặc đòi ra ngoài đá bóng.",
+        explain: "Có động từ “was raining” và nghĩa nhượng bộ → chọn liên từ “Even though”."
+      },
+      {
+        q: "The team lost the final match ______ their poor defense in the second half.",
+        options: ["because", "because of", "although", "unless"],
+        answer: 1,
+        structure: "Sau chỗ trống là cụm danh từ “their poor defense”",
+        meaning: "Đội bóng thua trận chung kết bởi vì hàng phòng ngự kém cỏi trong hiệp hai.",
+        explain: "“Their poor defense” là cụm danh từ (không có động từ) → chọn “because of”."
+      }
+    ];
+
+    /* =====================================================================
+       2. TRẠNG THÁI ỨNG DỤNG (State)
+       ===================================================================== */
+    let currentTab = 'home';
+    let currentQuestionIndex = 0;
+    let userAnswers = new Array(quizData.length).fill(null); // lưu index đáp án đã chọn
+    let sfxEnabled = true;
+    let audioCtx = null;
+
+    /* =====================================================================
+       3. HIỆU ỨNG ÂM THANH (Web Audio API - không cần file ngoài)
+       ===================================================================== */
+    function initAudio() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function playTone(freq, startTime, duration, type = 'sine', volume = 0.14) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, startTime);
+      gain.gain.setValueAtTime(0.001, startTime);
+      gain.gain.exponentialRampToValueAtTime(volume, startTime + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(startTime);
+      osc.stop(startTime + duration + 0.02);
+    }
+
+    function playCorrectSound() {
+      if (!sfxEnabled) return;
+      initAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      // Chime vui tai C5 -> E5 -> G5
+      playTone(523.25, now, 0.18, 'triangle', 0.16);
+      playTone(659.25, now + 0.11, 0.2, 'triangle', 0.16);
+      playTone(783.99, now + 0.22, 0.35, 'triangle', 0.18);
+    }
+
+    function playWrongSound() {
+      if (!sfxEnabled) return;
+      initAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      // Buzzer nhẹ nhàng nốt trầm E3 -> C3
+      playTone(164.81, now, 0.2, 'sawtooth', 0.08);
+      playTone(130.81, now + 0.14, 0.28, 'sawtooth', 0.09);
+    }
+
+    function toggleSfx() {
+      sfxEnabled = !sfxEnabled;
+      document.getElementById('sfxIcon').textContent = sfxEnabled ? '🔊' : '🔇';
+      document.getElementById('sfxText').textContent = sfxEnabled ? 'SFX' : 'Tắt';
+      if (sfxEnabled) playCorrectSound();
+    }
+
+    /* =====================================================================
+       4. TÍNH TOÁN & CẬP NHẬT TIẾN ĐỘ / ĐIỂM SỐ
+       ===================================================================== */
+    function getStats() {
+      let answered = 0, correct = 0, wrong = 0;
+      userAnswers.forEach((ans, idx) => {
+        if (ans !== null) {
+          answered++;
+          if (ans === quizData[idx].answer) correct++;
+          else wrong++;
+        }
+      });
+      return { answered, correct, wrong };
+    }
+
+    function updateProgressWidgets() {
+      const { answered, correct, wrong } = getStats();
+      const pct = Math.round((answered / quizData.length) * 100);
+
+      const sideBar = document.getElementById('sideProgressBar');
+      if (sideBar) sideBar.style.width = `${pct}%`;
+      const sAns = document.getElementById('sideAnswered');
+      if (sAns) sAns.textContent = answered;
+      const sCor = document.getElementById('sideCorrect');
+      if (sCor) sCor.textContent = correct;
+      const sWro = document.getElementById('sideWrong');
+      if (sWro) sWro.textContent = wrong;
+
+      // Cập nhật trong trang chủ nếu đang mở
+      const homeBar = document.getElementById('homeProgressBar');
+      if (homeBar) homeBar.style.width = `${pct}%`;
+      const hAns = document.getElementById('homeAnswered');
+      if (hAns) hAns.textContent = answered;
+      const hCor = document.getElementById('homeCorrect');
+      if (hCor) hCor.textContent = correct;
+      const hWro = document.getElementById('homeWrong');
+      if (hWro) hWro.textContent = wrong;
+    }
+
+    /* =====================================================================
+       5. CHUYỂN TAB & RENDER NỘI DUNG
+       ===================================================================== */
+    function switchTab(tab) {
+      currentTab = tab;
+      ['home', 'theory', 'compare', 'tips', 'quiz'].forEach(t => {
+        const btn = document.getElementById(`nav-${t}`);
+        if (btn) btn.classList.toggle('pill-active', t === tab);
+      });
+
+      const container = document.getElementById('contentArea');
+      if (tab === 'home') renderHome(container);
+      else if (tab === 'theory') renderTheory(container);
+      else if (tab === 'compare') renderCompare(container);
+      else if (tab === 'tips') renderTips(container);
+      else if (tab === 'quiz') renderQuiz(container);
+
+      updateProgressWidgets();
+    }
+
+    function renderHome(container) {
+      const { answered, correct, wrong } = getStats();
+      const pct = Math.round((answered / quizData.length) * 100);
+      container.innerHTML = `
+        <div class="animate-fade-up flex flex-col items-center text-center py-3 sm:py-5">
+          <div class="font-cute text-3xl sm:text-4xl font-bold text-[#4a7a2c] mb-1 flex items-center gap-2">
+            <span>🍀</span>
+            <span>Welcome!</span>
+          </div>
+          <p class="font-cute text-sm sm:text-base font-bold text-[#6c8f51] mb-4">
+            liên từ phụ thuộc 🌿 giới từ tương đương 🌿 30 câu
+          </p>
+
+          <p class="text-[15px] leading-relaxed text-[#526d3c] max-w-xl mb-5 font-semibold">
+            Chào bạn! Đây là góc học tập nhỏ xinh giúp bạn nắm chắc cách phân biệt
+            <span class="bg-[#fff8c4] px-1.5 py-0.5 rounded-md">Liên từ phụ thuộc</span> và
+            <span class="bg-[#d9f0fb] px-1.5 py-0.5 rounded-md">Giới từ tương đương</span>
+            trong các bài đọc điền từ (Cloze Test), tránh bẫy ngữ pháp và luyện tập ngay 30 câu trắc nghiệm có giải thích chi tiết!
+          </p>
+
+          <!-- Hộp tiến độ học tập -->
+          <div class="w-full max-w-lg bg-[#f4fae8] border-2 border-[#c2ddab] rounded-2xl p-4 mb-5 text-left shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-cute font-bold text-sm text-[#496335]">Tiến độ luyện tập hiện tại</span>
+              <span class="font-cute font-bold text-sm text-[#4a7a2c]"><span id="homeAnswered">${answered}</span>/30 câu (${pct}%)</span>
+            </div>
+            <div class="w-full bg-white h-3.5 rounded-full overflow-hidden border border-[#cbe2b6] mb-3">
+              <div id="homeProgressBar" class="bg-[#78a958] h-full rounded-full transition-all duration-300" style="width: ${pct}%;"></div>
+            </div>
+            <div class="flex justify-center gap-4 text-xs sm:text-sm font-bold">
+              <span class="bg-[#e3f6df] text-[#2f7a38] px-3 py-1 rounded-full border border-[#b4dfb0]">✓ Đúng: <span id="homeCorrect">${correct}</span></span>
+              <span class="bg-[#fde8e8] text-[#b84444] px-3 py-1 rounded-full border border-[#f5bcbc]">✗ Sai: <span id="homeWrong">${wrong}</span></span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-3">
+            <button onclick="switchTab('theory')" class="pill-btn bg-[#d9f0fb] text-[#2d627d] border-2 border-[#b2ddf2] font-cute font-bold px-5 py-2.5 rounded-full">
+              📖 Xem lý thuyết
+            </button>
+            <button onclick="switchTab('quiz')" class="pill-btn bg-[#fff8c4] text-[#7c5a18] border-2 border-[#efe292] font-cute font-bold px-5 py-2.5 rounded-full">
+              ✨ Bắt đầu làm 30 câu
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTheory(container) {
+      container.innerHTML = `
+        <div class="animate-fade-up space-y-4">
+          <h2 class="font-cute text-2xl font-bold text-[#4a7a2c] text-center">Bản chất &amp; Dấu hiệu nhận diện 🌿</h2>
+
+          <!-- Quy tắc vàng -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="bg-[#fff8c4]/75 border-2 border-[#efe292] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#7c5a18] text-lg mb-1">1. Liên từ phụ thuộc</h3>
+              <p class="font-bold text-sm bg-white/80 inline-block px-2.5 py-1 rounded-lg border border-[#efe292] mb-2">
+                + Mệnh đề (S + V chia thì)
+              </p>
+              <p class="text-sm leading-relaxed text-[#6b5322]">
+                Ngay sau chỗ trống có cả <strong>chủ ngữ</strong> và <strong>động từ chia theo thì</strong> (<em>is, was, worked, can…</em>).<br />
+                <strong>VD:</strong> <em><u>Although</u> <strong>the rain was</strong> heavy, we went out.</em>
+              </p>
+            </div>
+            <div class="bg-[#d9f0fb]/75 border-2 border-[#b2ddf2] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#2d627d] text-lg mb-1">2. Giới từ tương đương</h3>
+              <p class="font-bold text-sm bg-white/80 inline-block px-2.5 py-1 rounded-lg border border-[#b2ddf2] mb-2">
+                + Cụm danh từ (NP) / V-ing
+              </p>
+              <p class="text-sm leading-relaxed text-[#2d5266]">
+                Ngay sau chỗ trống chỉ có <strong>danh từ, cụm danh từ</strong> hoặc <strong>V-ing</strong> — không có động từ chia thì.<br />
+                <strong>VD:</strong> <em><u>Despite</u> <strong>the heavy rain</strong>, we went out.</em>
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 bước làm bài đọc điền -->
+          <div class="bg-[#f4fae8] border-2 border-[#c2ddab] rounded-2xl p-4 sm:p-5">
+            <h3 class="font-cute font-bold text-[#4a7a2c] text-lg mb-3">3 bước xác định cực nhanh trong bài đọc điền (Cloze Test)</h3>
+            <ol class="space-y-2.5 text-sm leading-relaxed">
+              <li class="flex gap-2.5">
+                <span class="bg-[#78a958] text-white font-cute font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">1</span>
+                <span><strong>Khoanh vùng sau chỗ trống:</strong> Đọc từ chỗ trống đến dấu phẩy (,) hoặc dấu chấm (.) gần nhất để kiểm tra xem có <em>động từ chia thì</em> hay không.</span>
+              </li>
+              <li class="flex gap-2.5">
+                <span class="bg-[#78a958] text-white font-cute font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">2</span>
+                <span><strong>Loại nhanh 2 đáp án sai cấu trúc:</strong> Thấy mệnh đề → loại giới từ. Thấy cụm N/V-ing → loại liên từ.</span>
+              </li>
+              <li class="flex gap-2.5">
+                <span class="bg-[#78a958] text-white font-cute font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">3</span>
+                <span><strong>Xét nghĩa giữa 2 vế câu:</strong> So sánh quan hệ <em>nhượng bộ, nguyên nhân, thời gian, điều kiện, bổ sung hay ngoại lệ</em> để chọn đáp án chuẩn xác nhất.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCompare(container) {
+      const rows = [
+        ["Nguyên nhân", "Because / Since / As", "Because of / Due to / Owing to / Thanks to"],
+        ["Nhượng bộ", "Although / Though / Even though", "Despite / In spite of"],
+        ["Thời gian", "While / When", "During (+ N sự kiện/thời gian)"],
+        ["Mục đích", "So that / In order that", "To / In order to / So as to (+ V-bare)"],
+        ["Điều kiện", "If / Unless / In case", "Without / In case of (+ N/V-ing)"],
+        ["Thay thế / Đối lập", "Whereas / While / Rather than", "Instead of (+ N/V-ing)"],
+        ["Bổ sung", "Besides (ngoài ra, trạng/giới từ)", "Beside (bên cạnh vị trí) · In addition to (+ N)"],
+        ["Ngoại lệ", "Except that (+ S + V)", "Except (for) / Apart from (+ N/V-ing)"]
+      ];
+      container.innerHTML = `
+        <div class="animate-fade-up space-y-3">
+          <h2 class="font-cute text-2xl font-bold text-[#4a7a2c] text-center">Bảng so sánh 8 nhóm từ tương đương 🌼</h2>
+          <p class="text-xs sm:text-sm text-center text-[#6b8653] font-semibold">Mẹo: Nhớ cột vàng đi với <strong>S + V</strong>, cột xanh đi với <strong>N / V-ing</strong> nhé!</p>
+          <div class="overflow-x-auto rounded-2xl border-2 border-[#c2ddab]">
+            <table class="w-full text-xs sm:text-sm border-collapse min-w-[460px]">
+              <thead>
+                <tr class="font-cute text-left">
+                  <th class="bg-[#78a958] text-white py-2.5 px-3">Nhóm nghĩa</th>
+                  <th class="bg-[#fff8c4] text-[#7c5a18] py-2.5 px-3">Liên từ (+ S + V)</th>
+                  <th class="bg-[#d9f0fb] text-[#2d627d] py-2.5 px-3">Giới từ / Cụm (+ N / V-ing)</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.map((r, i) => `
+                  <tr class="${i % 2 === 0 ? 'bg-white' : 'bg-[#f8fcf2]'} border-t border-[#e0ecd3]">
+                    <td class="py-2.5 px-3 font-cute font-bold text-[#4a7a2c]">${r[0]}</td>
+                    <td class="py-2.5 px-3 font-semibold text-[#6b5322]">${r[1]}</td>
+                    <td class="py-2.5 px-3 font-semibold text-[#2d5266]">${r[2]}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTips(container) {
+      container.innerHTML = `
+        <div class="animate-fade-up space-y-3.5">
+          <h2 class="font-cute text-2xl font-bold text-[#4a7a2c] text-center">Mẹo tránh bẫy kinh điển ⚠️</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+            <div class="bg-[#fff8c4]/70 border-2 border-[#efe292] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#7c5a18] mb-1.5">1. Bẫy “the fact that”</h3>
+              <p class="text-[#6b5322] leading-relaxed">
+                Khi thấy <strong>the fact that + S + V</strong> ngay sau chỗ trống, từ chính là danh từ <em>“the fact”</em> → <strong>bắt buộc chọn giới từ</strong> (<em>despite / in spite of / because of / due to / on account of</em>).
+              </p>
+            </div>
+            <div class="bg-[#d9f0fb]/70 border-2 border-[#b2ddf2] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#2d627d] mb-1.5">2. Bẫy Mệnh đề quan hệ</h3>
+              <p class="text-[#2d5266] leading-relaxed">
+                Đôi khi có động từ sau chỗ trống nhưng nó nằm trong mệnh đề quan hệ (<em>which/that/who…</em>). Ví dụ: <em>______ the book <u>which I bought</u>…</em> vẫn chỉ là cụm danh từ → chọn <strong>giới từ</strong>!
+              </p>
+            </div>
+            <div class="bg-[#f4fae8] border-2 border-[#c2ddab] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#4a7a2c] mb-1.5">3. Besides vs Beside &amp; During vs While</h3>
+              <p class="text-[#496335] leading-relaxed">
+                • <strong>Besides</strong> = ngoài ra / bên cạnh đó.<br />
+                • <strong>Beside</strong> = ở ngay bên cạnh (vị trí).<br />
+                • <strong>During</strong> + N ≠ <strong>While</strong> + S + V.
+              </p>
+            </div>
+            <div class="bg-[#fde8e8]/75 border-2 border-[#f5bcbc] rounded-2xl p-4">
+              <h3 class="font-cute font-bold text-[#9e3c3c] mb-1.5">4. Tuyệt đối KHÔNG có “Despite of”</h3>
+              <p class="text-[#803333] leading-relaxed">
+                • <strong>Despite</strong> (không có <em>of</em>) = <strong>In spite of</strong> (có <em>of</em>).<br />
+                • Không dùng 2 liên từ tương ứng cùng lúc (VD: sai <em>Although…, but…</em>).
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderQuiz(container) {
+      const q = quizData[currentQuestionIndex];
+      const chosen = userAnswers[currentQuestionIndex];
+      const isAnswered = chosen !== null;
+      const letters = ['A', 'B', 'C', 'D'];
+
+      // Tạo thanh chọn nhanh 1 - 30
+      const quickJumpHtml = quizData.map((_, idx) => {
+        let colorClass = 'bg-[#fff8c4] text-[#7c5a18] border-[#efe292]'; // chưa làm
+        if (userAnswers[idx] !== null) {
+          if (userAnswers[idx] === quizData[idx].answer) {
+            colorClass = 'bg-[#bbf7d0] text-[#166534] border-[#86efac]'; // đúng
+          } else {
+            colorClass = 'bg-[#fecaca] text-[#991b1b] border-[#fca5a5]'; // sai
+          }
+        }
+        const activeRing = idx === currentQuestionIndex ? 'ring-2 ring-[#4a7a2c] scale-110' : '';
+        return `
+          <button onclick="goToQuestion(${idx})"
+            class="w-7 h-7 sm:w-8 sm:h-8 rounded-full text-xs font-cute font-bold border ${colorClass} ${activeRing} transition flex items-center justify-center hover:scale-105">
+            ${idx + 1}
+          </button>
+        `;
+      }).join('');
+
+      // Tạo các nút đáp án A/B/C/D
+      const optionsHtml = q.options.map((opt, idx) => {
+        let btnClass = 'bg-[#f8fcf2] hover:bg-[#eef7e1] border-[#cde2b6] text-[#425c2e]';
+        let icon = '';
+        if (isAnswered) {
+          if (idx === q.answer) {
+            btnClass = 'bg-[#d4f5cf] border-[#66b85c] text-[#1f5e24] font-extrabold';
+            icon = '<span class="ml-auto text-lg">✓</span>';
+          } else if (idx === chosen && chosen !== q.answer) {
+            btnClass = 'bg-[#fddddd] border-[#e07a7a] text-[#942b2b] font-extrabold animate-shake';
+            icon = '<span class="ml-auto text-lg">✗</span>';
+          } else {
+            btnClass = 'bg-[#f7f7f7] border-[#e2e2e2] text-[#999999]';
+          }
+        }
+        return `
+          <button ${isAnswered ? 'disabled' : `onclick="selectAnswer(${idx})"`}
+            class="w-full text-left px-4 py-2.5 rounded-2xl border-2 font-semibold text-sm sm:text-[15px] flex items-center gap-3 transition ${btnClass}">
+            <span class="font-cute font-bold w-7 h-7 rounded-full bg-white/80 border border-current/20 flex items-center justify-center shrink-0">
+              ${letters[idx]}
+            </span>
+            <span>${opt}</span>
+            ${icon}
+          </button>
+        `;
+      }).join('');
+
+      // Hộp giải thích tức thì
+      const explainHtml = isAnswered ? `
+        <div class="mt-4 animate-fade-up rounded-2xl p-4 border-2 ${chosen === q.answer ? 'bg-[#f0fae8] border-[#9cd189]' : 'bg-[#fff8c4]/80 border-[#efe292]'}">
+          <div class="font-cute font-bold text-base mb-1.5 ${chosen === q.answer ? 'text-[#2f7a38]' : 'text-[#9e473c]'}">
+            ${chosen === q.answer ? '🎉 Chính xác rồi!' : `💡 Chưa đúng mất rồi! Đáp án đúng là ${letters[q.answer]} (${q.options[q.answer]})`}
+          </div>
+          <div class="text-xs sm:text-sm space-y-1 text-[#435933] leading-relaxed">
+            <p><strong>• Dấu hiệu ngữ pháp:</strong> ${q.structure}.</p>
+            <p><strong>• Nghĩa câu:</strong> <em>${q.meaning}</em></p>
+            <p><strong>• Giải thích chi tiết:</strong> ${q.explain}</p>
+          </div>
+        </div>
+      ` : '';
+
+      container.innerHTML = `
+        <div class="animate-fade-up flex flex-col">
+          <!-- Thanh tiêu đề câu hỏi -->
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-cute font-bold text-sm sm:text-base bg-[#d9f0fb] text-[#2d627d] px-3.5 py-1 rounded-full border border-[#b2ddf2]">
+              Câu ${currentQuestionIndex + 1} / ${quizData.length}
+            </span>
+            <span class="text-xs font-bold text-[#6b8653]">
+              Chọn đáp án để xem giải thích ngay ✨
+            </span>
+          </div>
+
+          <!-- Nội dung câu hỏi -->
+          <div class="bg-[#fffdf0] border-2 border-[#f2e8a7] rounded-2xl p-4 mb-3.5">
+            <p class="font-bold text-[15px] sm:text-lg text-[#3d5429] leading-relaxed">
+              ${q.q}
+            </p>
+          </div>
+
+          <!-- 4 lựa chọn -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${optionsHtml}
+          </div>
+
+          <!-- Giải thích chi tiết -->
+          ${explainHtml}
+
+          <!-- Nút chuyển câu trước / sau -->
+          <div class="flex items-center justify-between gap-3 mt-4">
+            <button onclick="goToQuestion(${Math.max(0, currentQuestionIndex - 1)})"
+              ${currentQuestionIndex === 0 ? 'disabled class="opacity-45 cursor-not-allowed font-cute font-bold text-sm px-4 py-2 rounded-full bg-[#eef4e8] text-[#6d8559] border border-[#cde2b6]"' : 'class="pill-btn font-cute font-bold text-sm px-4 py-2 rounded-full bg-[#d9f0fb] text-[#2d627d] border-2 border-[#b2ddf2]"'}>
+              ← Câu trước
+            </button>
+            ${currentQuestionIndex === quizData.length - 1
+              ? `<button onclick="openScoreModal()" class="pill-btn font-cute font-bold text-sm px-5 py-2 rounded-full bg-[#78a958] text-white border-2 border-[#679549]">Xem tổng kết 🍀</button>`
+              : `<button onclick="goToQuestion(${currentQuestionIndex + 1})" class="pill-btn font-cute font-bold text-sm px-4 py-2 rounded-full bg-[#fff8c4] text-[#7c5a18] border-2 border-[#efe292]">Câu tiếp →</button>`
+            }
+          </div>
+
+          <!-- Thanh chọn nhanh 1 - 30 -->
+          <div class="mt-4 pt-3 border-t-2 border-dashed border-[#dcebc7]">
+            <p class="font-cute text-xs font-bold text-[#6b8653] mb-2 text-center">Chọn nhanh số câu (1 – 30)</p>
+            <div class="flex flex-wrap justify-center gap-1.5">
+              ${quickJumpHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function goToQuestion(idx) {
+      currentQuestionIndex = idx;
+      renderQuiz(document.getElementById('contentArea'));
+    }
+
+    function selectAnswer(optIdx) {
+      if (userAnswers[currentQuestionIndex] !== null) return;
+      userAnswers[currentQuestionIndex] = optIdx;
+
+      const isCorrect = optIdx === quizData[currentQuestionIndex].answer;
+      if (isCorrect) playCorrectSound();
+      else playWrongSound();
+
+      updateProgressWidgets();
+      renderQuiz(document.getElementById('contentArea'));
+
+      // Nếu đã làm đủ 30 câu thì tự mở bảng tổng kết sau 0.9s
+      const { answered } = getStats();
+      if (answered === quizData.length) {
+        setTimeout(() => openScoreModal(), 900);
+      }
+    }
+
+    /* =====================================================================
+       6. XỬ LÝ MODAL
+       ===================================================================== */
+    function openSummaryModal() {
+      const m = document.getElementById('summaryModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function openScoreModal() {
+      const { answered, correct, wrong } = getStats();
+      document.getElementById('modalAnswered').textContent = `${answered}/30`;
+      document.getElementById('modalCorrect').textContent = correct;
+      document.getElementById('modalWrong').textContent = wrong;
+
+      const praiseEl = document.getElementById('scorePraise');
+      const emojiEl = document.getElementById('scoreEmoji');
+      if (answered < 30) {
+        emojiEl.textContent = '🌱';
+        praiseEl.textContent = `Bạn đã làm ${answered}/30 câu rồi! Cố gắng hoàn thành nốt nhé!`;
+      } else if (correct >= 27) {
+        emojiEl.textContent = '🏆';
+        praiseEl.textContent = 'Xuất sắc quá đi! Bạn đã làm chủ hoàn toàn chuyên đề này!';
+      } else if (correct >= 20) {
+        emojiEl.textContent = '🍀';
+        praiseEl.textContent = 'Rất tốt! Xem lại vài câu sai là đạt điểm tối đa ngay thôi!';
+      } else {
+        emojiEl.textContent = '💪';
+        praiseEl.textContent = 'Đừng nản nhé! Đọc kỹ phần Bảng so sánh rồi làm lại lần nữa nào!';
+      }
+
+      const m = document.getElementById('scoreModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function openResetModal() {
+      const m = document.getElementById('resetModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function confirmReset() {
+      userAnswers = new Array(quizData.length).fill(null);
+      currentQuestionIndex = 0;
+      closeModal('resetModal');
+      updateProgressWidgets();
+      switchTab('quiz');
+    }
+
+    // Khởi tạo giao diện ban đầu
+    window.addEventListener('DOMContentLoaded', () => {
+      switchTab('home');
+    });
+  </script>
+</body>
+</html>
